@@ -1,12 +1,11 @@
-# Momen Salama
+### Hey there! 👋
 
-I’m a Frontend Engineer based in Egypt. I build accessible interfaces for complex product workflows, with a focus on design systems, API integration, and automated testing.
+I'm a Frontend Engineer based in Cairo, Egypt 🇪🇬
 
-My recent work includes shared UI for English and Arabic, dashboards backed by permission-scoped data, and automated tests for document workflows. I’ve worked with international teams using JavaScript, TypeScript, React, and Vue.
+- 💻 I work with JavaScript, TypeScript, React, Next.js, and Tailwind CSS.
+- 🌱 I'm interested in web accessibility, design systems, and building better web experiences.
+- 🚀 Currently exploring backend and full-stack development.
 
-**Selected code**
+Feel free to connect with me!
 
-- [Policy Pilot](https://github.com/momensalama/policy-pilot) — A prototype that takes a company assessment through streaming chat to an editable policy draft.
-- [AI Journal](https://github.com/momensalama/fullstack-nextjs-journal-ai-app) — A Next.js course project adapted to use Groq for summaries and sentiment analysis and Gemini embeddings to search past entries.
-
-[Portfolio](https://momensalama.momensalama712.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/momensalamaegypt) · [Email](mailto:momensalamawork@gmail.com)
+[Portfolio](https://momensalama.momensalama712.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/momensalamaa/) · [X (Twitter)](https://x.com/momen_salamaa) · [Email](mailto:momensalamawork@gmail.com)
