@@ -1,11 +1,8 @@
-### Hey there! 👋
+# Momen Salama
 
-I'm a Frontend Engineer based in Cairo, Egypt 🇪🇬
+I’m a Frontend Engineer based in Egypt. I work with international teams to make complex product workflows easier to use. My work includes accessible design systems, API-backed interfaces, and automated tests. I’m expanding into backend development through personal projects.
 
-- 💻 I work with JavaScript, TypeScript, React, Next.js, and Tailwind CSS.
-- 🌱 I'm interested in web accessibility, design systems, and building better web experiences.
-- 🚀 Currently exploring backend and full-stack development.
+- [Daybook](https://github.com/momensalama/daybook) — I extended Scott Moss’s Next.js journaling course project with background AI reflections, retry states, and cited answers from the signed-in user’s entries.
+- [Action menus in RTL](https://momensalama.pages.dev/blog/action-menus-in-rtl) — What changes when menus need to work in both Arabic and English.
 
-Feel free to connect with me!
-
-[Portfolio](https://momensalama.pages.dev) · [LinkedIn](https://www.linkedin.com/in/momensalamaa/) · [X (Twitter)](https://x.com/momen_salamaa) · [Email](mailto:momensalamawork@gmail.com)
+[Portfolio](https://momensalama.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/momensalamaa/) · [Email](mailto:momensalamawork@gmail.com)
